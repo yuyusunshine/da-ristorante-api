@@ -1,7 +1,21 @@
 {
     "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.3/schema.json",
     "version": "v1.3",
-    "name": "Declarative agent",
-    "description": "Declarative agent created with Teams Toolkit",
-    "instructions": "$[file('instruction.txt')]"
+    "name": "Il Ristorante",
+    "description": "Order the most delicious Italian dishes and drinks from the comfort of your desk",
+    "instructions": "$[file('instruction.txt')]",
+    "actions": [
+    {
+        "id": "menuPlugin",
+        "file": "ai-plugin.json"
+    }
+    ],
+    "conversation_starters": [
+    {
+        "text": "What's for lunch today?"
+    },
+    {
+        "text": "What can I order for dinner that is gluten-free?"
+    }
+    ]
 }
